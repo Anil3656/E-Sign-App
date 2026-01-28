@@ -1,4 +1,4 @@
-# IMCS E-Sign Backend Python - Comprehensive Documentation
+# E-Sign App Python - Comprehensive Documentation
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
@@ -15,7 +15,7 @@
 
 ## Project Overview
 
-The IMCS E-Sign Backend is a Django-based REST API application that provides electronic signature functionality for multi-tenant organizations. The system supports document template creation, document generation, sequential signing workflows, and comprehensive user management across different company databases.
+The E-Sign App is a Django-based REST API application that provides electronic signature functionality for multi-tenant organizations. The system supports document template creation, document generation, sequential signing workflows, and comprehensive user management across different company databases.
 
 ### Key Features
 - **Multi-tenancy**: Separate databases for each company
